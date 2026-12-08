@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+:root {
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+.font-serif {
+  font-family: var(--font-heading), Georgia, serif;
+}
+
+.font-sans {
+  font-family: var(--font-body), system-ui, -apple-system, sans-serif;
+}
